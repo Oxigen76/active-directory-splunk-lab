@@ -98,13 +98,15 @@ start_from = oldest
 | Configurația forwarderului, verificată cu `btool` | [12](screenshots/12-inputs-win-dc01.png), [13](screenshots/13-btool-check.png) |
 | Panourile dashboard-ului | [14](screenshots/14-dashboard-main.png), [15](screenshots/15-dashboard-details.png) |
 
-ID-urile AWS, adresele IP publice și parolele au fost mascate sau eliminate. Fișierul XML este versiunea din jurnal și are mai puține panouri decât capturile.
+Am creat contul de test exclusiv pentru acest laborator, folosind o identitate fictivă. Am mascat sau eliminat din materialele publicate ID-urile AWS, adresele IP publice și parolele.
+
+[Fișierul XML al dashboardului](splunk/dashboards/windows_ingestion_health.xml) corespunde versiunii din jurnal și conține patru dintre cele opt panouri vizibile în capturi.
 
 ## Limitări cunoscute
 
 - **Acces intern prea larg:** am permis tot traficul între membrii `Lab-SG`, ca să rezolv intrarea în domeniu. Varianta mai bună, notată în jurnale, dar neconsemnată ca aplicată, este să enumăr explicit porturile AD și să restrâng intervalul RPC dinamic.
 - **Instalare manuală:** nu există Infrastructure as Code, deci laboratorul nu poate fi refăcut doar din acest repo.
-- **Doar colectare:** laboratorul colectează și afișează evenimente. Încă nu detectează și nu răspunde automat la nimic.
+- **Monitorizarea autentificărilor:** [Captura 14](screenshots/14-dashboard-main.png) arată autentificări reușite (4624) pe ambele sisteme Windows. Interogarea graficului include și autentificările eșuate (4625), dar în intervalul afișat se vede doar seria Success. Nu am implementat sau testat o regulă de alertare pentru autentificări eșuate repetate.
 - **Scară mică:** sunt două mașini Windows și un utilizator de test, cu volume mici de evenimente.
 
 ## Pașii următori

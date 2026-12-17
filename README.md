@@ -98,13 +98,15 @@ start_from = oldest
 | Forwarder configuration, checked with `btool` | [12](screenshots/12-inputs-win-dc01.png), [13](screenshots/13-btool-check.png) |
 | Dashboard panels | [14](screenshots/14-dashboard-main.png), [15](screenshots/15-dashboard-details.png) |
 
-AWS IDs, public IP addresses and passwords have been masked or removed. The XML file is the version from the journal and has fewer panels than the screenshots.
+I created the test account solely for this lab. It represents a fictional user. I masked or removed AWS IDs, public IP addresses and passwords from the published material.
+
+The [dashboard XML](splunk/dashboards/windows_ingestion_health.xml) matches the version in the journal and contains four of the eight panels shown in the screenshots.
 
 ## Known limitations
 
 - **Broad internal access:** `Lab-SG` was opened to all traffic between its members to fix the domain join. The better approach, noted in the journals but not recorded as applied, is to list the AD ports explicitly and restrict the dynamic RPC range.
 - **Manual setup:** there is no Infrastructure as Code, so the lab cannot be rebuilt from this repository alone.
-- **Collection only:** the lab collects and displays events. It does not yet detect or respond to anything automatically.
+- **Logon monitoring:** [Screenshot 14](screenshots/14-dashboard-main.png) shows successful logons (4624) on both Windows hosts. The chart also queries failed logons (4625), but only the Success series is visible in that time window. I did not implement or test a rule to alert on repeated failed logons.
 - **Small scale:** there are two Windows hosts and one test user, with low event volumes.
 
 ## Next steps

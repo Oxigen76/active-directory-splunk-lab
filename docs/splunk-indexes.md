@@ -63,8 +63,9 @@ Toate indexurile au fost create cu aceleași **setări standard** pentru consist
 
 ---
 
-🔑 **Beneficiu final**:  
-Structura modulară de indexuri permite rularea de căutări Splunk foarte precise:  
+### Exemple de căutări SPL
+
+Prima căutare afișează evenimente de autentificare eșuată (4625). Pentru a detecta încercări repetate, ar trebui să corelez evenimentele într-un interval de timp și să testez regula. A doua căutare este un exemplu pentru Sysmon. În laborator am rezervat indexul, iar instalarea Sysmon a rămas în plan.
 
 ```spl
 index=wineventlog_security EventCode=4625
