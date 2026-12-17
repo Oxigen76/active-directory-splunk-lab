@@ -1,0 +1,9 @@
+.DS_Store
+.env
+*.pem
+*.ppk
+*.key
+*.pfx
+*.rdp
+**/passwd
+**/user-seed.conf
