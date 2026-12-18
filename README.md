@@ -98,7 +98,9 @@ start_from = oldest
 | Forwarder configuration, checked with `btool` | [12](screenshots/12-inputs-win-dc01.png), [13](screenshots/13-btool-check.png) |
 | Dashboard panels | [14](screenshots/14-dashboard-main.png), [15](screenshots/15-dashboard-details.png) |
 
-I created the test account solely for this lab. It represents a fictional user. I masked or removed AWS IDs, public IP addresses and passwords from the published material.
+The [build walkthrough](docs/build-walkthrough.md) shows the whole lab step by step, with 37 screenshots.
+
+I created the test account solely for this lab. It represents a fictional user. I masked or removed AWS IDs, the account number, public IP addresses and passwords from the published material.
 
 The [dashboard XML](splunk/dashboards/windows_ingestion_health.xml) matches the version in the journal and contains four of the eight panels shown in the screenshots.
 
@@ -132,12 +134,13 @@ The [dashboard XML](splunk/dashboards/windows_ingestion_health.xml) matches the 
 active-directory-splunk-lab/
 ├── README.md, README_RO.md   Documentation in English and Romanian
 ├── docs/
+│   ├── build-walkthrough.md  Step-by-step build with screenshots (also in Romanian)
 │   ├── journal/              Daily lab journals (in Romanian)
 │   └── splunk-indexes.md     Index design (in Romanian)
 ├── splunk/
 │   ├── dashboards/           Dashboard XML
 │   └── inputs/               Forwarder configuration per host
-└── screenshots/              15 selected screenshots
+└── screenshots/              15 selected screenshots, plus 22 in walkthrough/
 ```
 
 ## Contact

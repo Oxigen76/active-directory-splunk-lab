@@ -98,7 +98,9 @@ start_from = oldest
 | Configurația forwarderului, verificată cu `btool` | [12](screenshots/12-inputs-win-dc01.png), [13](screenshots/13-btool-check.png) |
 | Panourile dashboard-ului | [14](screenshots/14-dashboard-main.png), [15](screenshots/15-dashboard-details.png) |
 
-Am creat contul de test exclusiv pentru acest laborator, folosind o identitate fictivă. Am mascat sau eliminat din materialele publicate ID-urile AWS, adresele IP publice și parolele.
+[Construcția pas cu pas](docs/build-walkthrough_RO.md) arată tot laboratorul în ordine, cu 37 de capturi.
+
+Am creat contul de test exclusiv pentru acest laborator, folosind o identitate fictivă. Am mascat sau eliminat din materialele publicate ID-urile AWS, numărul contului, adresele IP publice și parolele.
 
 [Fișierul XML al dashboardului](splunk/dashboards/windows_ingestion_health.xml) corespunde versiunii din jurnal și conține patru dintre cele opt panouri vizibile în capturi.
 
@@ -132,12 +134,13 @@ Am creat contul de test exclusiv pentru acest laborator, folosind o identitate f
 active-directory-splunk-lab/
 ├── README.md, README_RO.md   Documentația în engleză și română
 ├── docs/
+│   ├── build-walkthrough_RO.md  Construcția pas cu pas, cu capturi (și în engleză)
 │   ├── journal/              Jurnale zilnice de laborator
 │   └── splunk-indexes.md     Structura indexurilor
 ├── splunk/
 │   ├── dashboards/           XML-ul dashboard-ului
 │   └── inputs/               Configurația forwarderelor, pe mașini
-└── screenshots/              15 capturi alese
+└── screenshots/              15 capturi alese, plus 22 în walkthrough/
 ```
 
 ## Contact
